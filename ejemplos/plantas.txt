@@ -1,0 +1,10 @@
+SI semillas_cubiertas=no ENTONCES filo=gimnosperma
+SI semillas_cubiertas=si ENTONCES filo=angiosperma
+SI filo=angiosperma Y cotiledones=dos ENTONCES orden=cariofilales
+SI filo=angiosperma Y cotiledones=dos ENTONCES orden=magnoliales
+SI filo=angiosperma Y cotiledones=dos ENTONCES orden=rosales
+SI filo=gimnosperma Y tamaño=grande Y forma_hoja=aciculares Y sexo_flor=unisexual ENTONCES familia=pinaceas
+SI filo=gimnosperma Y cotiledones=ninguno Y forma_hoja=aciculares Y consistencia=leñosas ENTONCES familia=cupresaceas
+SI filo=angiosperma Y cotiledones=uno Y tamaño=mediano Y consistencia=herbacea Y sexo_flor=unisexual ENTONCES familia=gramineas
+SI familia=gramineas ENTONCES genero=oryza
+SI genero=oryza Y origen=sureste_asiatico Y fruto=grano ENTONCES especie=arroz

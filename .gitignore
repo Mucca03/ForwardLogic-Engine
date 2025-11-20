@@ -1,0 +1,7 @@
+/build/
+ /dist/
+ /nbproject/private/
+/nbproject/Makefile-*
+/nbproject/Package-*
+/nbproject/configurations.xml
+**/*.class
