@@ -100,8 +100,8 @@ SI BEBIDA_ALCOHOLICA=NO ENTONCES BEBIDA=GASEOSA
 ### 1️⃣ Clone the repository
 
 ```sh
-git clone https://github.com/tuusuario/digameX.git
-cd digameX
+git clone https://github.com/Mucca03/ForwardLogic-Engine.git
+cd ForwardLogic-Engine
 ```
 
 ### 2️⃣ Open in your IDE and compile and run
